@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-11-28T20:14:51.968Z",
+  "exported_at": "2026-11-29T07:38:10.312Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 5853600
+    "sim_time_seconds_from_genesis": 5896800
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -23,24 +23,27 @@
     "id": "MO-0119",
     "status": "NEW",
     "classification": "KNOWN_MO",
-    "title": "Possible Transport Document Fraud",
+    "title": "Possible Carrier Identity Takeover",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-    "correlation_index": 16,
+    "correlation_index": 27,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
-    "confidence_band": "MINIMAL",
+    "confidence_band": "WATCH",
     "recurrence_count": 5,
     "first_observed_at": 5820677,
     "opened_at": 5825700,
-    "last_observed_at": 5852100,
-    "related_pattern_id": "FFT-010",
+    "last_observed_at": 5896800,
+    "related_pattern_id": "FFT-003",
     "signal_types": [
+      "EQUIPMENT_CARRIER_MISMATCH",
       "FALSE_MILESTONE_STAMP",
+      "GPS_SIGNAL_LOST",
       "HANDOVER_GAP",
       "MANIFEST_CHANGED",
+      "SEAL_MISMATCH",
       "STAGED_BREAKDOWN",
       "UNEXPECTED_STOP"
     ],
-    "signal_count": 5,
+    "signal_count": 9,
     "entity_ids": {
       "truck_id": "TRU-016",
       "driver_id": "DRI-005",
@@ -55,20 +58,23 @@
       "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
       "status": "NEW",
       "classification": "KNOWN_MO",
-      "title": "Possible Transport Document Fraud",
+      "title": "Possible Carrier Identity Takeover",
       "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-      "correlationIndex": 16,
+      "correlationIndex": 27,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-      "confidenceBand": "MINIMAL",
+      "confidenceBand": "WATCH",
       "recurrenceCount": 5,
       "firstObservedAt": 5820677,
       "openedAt": 5825700,
-      "lastObservedAt": 5852100,
-      "relatedPatternId": "FFT-010",
+      "lastObservedAt": 5896800,
+      "relatedPatternId": "FFT-003",
       "signalTypes": [
+        "EQUIPMENT_CARRIER_MISMATCH",
         "FALSE_MILESTONE_STAMP",
+        "GPS_SIGNAL_LOST",
         "HANDOVER_GAP",
         "MANIFEST_CHANGED",
+        "SEAL_MISMATCH",
         "STAGED_BREAKDOWN",
         "UNEXPECTED_STOP"
       ],
@@ -99,6 +105,22 @@
         {
           "at": 5848800,
           "signalType": "MANIFEST_CHANGED"
+        },
+        {
+          "at": 5880900,
+          "signalType": "GPS_SIGNAL_LOST"
+        },
+        {
+          "at": 5888259,
+          "signalType": "MANIFEST_CHANGED"
+        },
+        {
+          "at": 5888400,
+          "signalType": "EQUIPMENT_CARRIER_MISMATCH"
+        },
+        {
+          "at": 5892600,
+          "signalType": "SEAL_MISMATCH"
         }
       ],
       "signals": [
@@ -141,37 +163,75 @@
           "at": 5848800,
           "facilityId": "FAC-002",
           "facilityName": "South Gate"
+        },
+        {
+          "signalType": "GPS_SIGNAL_LOST",
+          "contribution": 1.2,
+          "reliability": 0.6,
+          "at": 5880900,
+          "facilityId": null,
+          "facilityName": null
+        },
+        {
+          "signalType": "MANIFEST_CHANGED",
+          "contribution": 1.3,
+          "reliability": 0.65,
+          "at": 5888259,
+          "facilityId": null,
+          "facilityName": null
+        },
+        {
+          "signalType": "EQUIPMENT_CARRIER_MISMATCH",
+          "contribution": 2.1,
+          "reliability": 0.7,
+          "at": 5888400,
+          "facilityId": null,
+          "facilityName": null
+        },
+        {
+          "signalType": "SEAL_MISMATCH",
+          "contribution": 2.3,
+          "reliability": 0.75,
+          "at": 5892600,
+          "facilityId": "FAC-001",
+          "facilityName": "North Gate"
         }
       ],
       "sites": [
+        {
+          "facilityId": "FAC-001",
+          "facilityName": "North Gate",
+          "signalCount": 1
+        },
         {
           "facilityId": "FAC-002",
           "facilityName": "South Gate",
           "signalCount": 1
         }
       ],
-      "unsitedSignalCount": 4,
-      "siteSpread": "PARTLY_UNSITED",
+      "unsitedSignalCount": 7,
+      "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
       "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
       "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
       "relatedPatterns": [
         {
-          "id": "FFT-010",
-          "name": "Transport Document Fraud",
+          "id": "FFT-003",
+          "name": "Carrier Identity Takeover",
           "votes": 5,
           "keywords": [
-            "consignment",
-            "document",
-            "falsif",
-            "forgery",
-            "proof of delivery"
+            "hijack",
+            "identity",
+            "impersonation",
+            "operator",
+            "takeover"
           ]
         },
         {
           "id": "FFT-004",
           "name": "Fictitious Pickup",
-          "votes": 4,
+          "votes": 5,
           "keywords": [
+            "cargo",
             "collection",
             "deception",
             "load theft",
@@ -181,8 +241,9 @@
         {
           "id": "FFT-006",
           "name": "Unsecured Parking Theft",
-          "votes": 4,
+          "votes": 5,
           "keywords": [
+            "cargo",
             "curtain",
             "parking",
             "roadside",
@@ -191,40 +252,35 @@
         }
       ],
       "resemblanceNotes": [
-        "This signal combination has recurred, and shares most vocabulary with Transport Document Fraud (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
+        "This signal combination has recurred, and shares most vocabulary with Carrier Identity Takeover (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
         "Shares some vocabulary with: Fictitious Pickup, Unsecured Parking Theft.",
         "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
       ],
       "legitimateExplanations": [
         {
-          "title": "An unattributable delivery signature.",
-          "actually": "Genuine receipt by agency staff, a temporary worker, or a third-party site operator whom the consignee does not have on record.",
-          "ruleOut": "Ask the consignee who was actually on site in that window rather than only whether the name is on the authorised list."
+          "title": "Contact details for an existing carrier have changed.",
+          "actually": "Genuine rebranding, domain migration, office relocation, or acquisition.",
+          "ruleOut": "Confirm the change through the pre-existing channel, not the new one, and require confirmation from a known contact. A genuine change survives verification through the old channel; a takeover does not."
         },
         {
-          "title": "Handwritten annotations added to a consignment note.",
-          "actually": "Legitimate reservations recorded at handover, which is exactly what the document is designed for.",
-          "ruleOut": "Establish when the annotation was made and by whom. Contemporaneous reservations are the correct use of the document; retrospective additions are not."
+          "title": "Bank account name differs from the operator name.",
+          "actually": "Legitimate use of a factoring company or a group treasury account, which is common in road freight.",
+          "ruleOut": "Require a written assignment or factoring agreement, and verify it with the factor directly. Legitimate factoring is documented and verifiable."
         },
         {
-          "title": "The same reference appearing twice.",
-          "actually": "A split delivery, a re-delivery after a failed attempt, or a documented partial movement.",
-          "ruleOut": "Check whether the duplication is explained by a recorded split or re-delivery event before treating it as reuse."
-        },
-        {
-          "title": "A milestone or delivery stamp has no matching independent gate record.",
-          "actually": "An asynchronous feed, a documented manual exception, a site-system outage or a legitimate handover outside the normal system path.",
-          "ruleOut": "Check the outage and exception logs, obtain the original CMR or consignee confirmation and record the reconciliation result before calling the stamp false."
+          "title": "A primary administrator or account owner changes shortly before a movement.",
+          "actually": "A genuine ownership transfer, staff change, leave cover or managed-service transition.",
+          "ruleOut": "Verify the change through the previously known operator channel, record the effective date and preserve the old-to-new administrator audit trail."
         }
       ],
       "countermeasures": [
         {
           "bucket": "detective",
-          "text": "Deduplicate delivery documents automatically by image hash and reference across movements and claims."
+          "text": "Run automated lookalike-domain detection against the domains of onboarded carriers."
         },
         {
           "bucket": "responsive",
-          "text": "Secure the original document before any dispute is progressed, since the evidential value of a copy is limited."
+          "text": "Notify the impersonated operator, which is a victim and will usually cooperate, and which may already hold evidence."
         }
       ]
     }
