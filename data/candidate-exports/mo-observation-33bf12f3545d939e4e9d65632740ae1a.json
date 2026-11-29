@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-11-29T07:38:10.312Z",
+  "exported_at": "2026-11-29T20:39:18.118Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 5896800
+    "sim_time_seconds_from_genesis": 5940000
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,22 +25,23 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+HANDOVER_GAP+MANIFEST_CHANGED",
-    "correlation_index": 22,
+    "correlation_index": 7,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
-    "confidence_band": "WATCH",
+    "confidence_band": "MINIMAL",
     "recurrence_count": 8,
     "first_observed_at": 5851952,
     "opened_at": 5857500,
-    "last_observed_at": 5896800,
+    "last_observed_at": 5917200,
     "related_pattern_id": "FFT-003",
     "signal_types": [
       "ACCOUNT_TAKEOVER",
       "DUPLICATE_ASSET_ID",
       "EQUIPMENT_CARRIER_MISMATCH",
       "HANDOVER_GAP",
-      "MANIFEST_CHANGED"
+      "MANIFEST_CHANGED",
+      "UNEXPECTED_STOP"
     ],
-    "signal_count": 5,
+    "signal_count": 6,
     "entity_ids": {
       "truck_id": "TRU-001",
       "driver_id": "DRI-027",
@@ -57,20 +58,21 @@
       "classification": "KNOWN_MO",
       "title": "Possible Carrier Identity Takeover",
       "signature": "EQUIPMENT_CARRIER_MISMATCH+HANDOVER_GAP+MANIFEST_CHANGED",
-      "correlationIndex": 22,
+      "correlationIndex": 7,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-      "confidenceBand": "WATCH",
+      "confidenceBand": "MINIMAL",
       "recurrenceCount": 8,
       "firstObservedAt": 5851952,
       "openedAt": 5857500,
-      "lastObservedAt": 5896800,
+      "lastObservedAt": 5917200,
       "relatedPatternId": "FFT-003",
       "signalTypes": [
         "ACCOUNT_TAKEOVER",
         "DUPLICATE_ASSET_ID",
         "EQUIPMENT_CARRIER_MISMATCH",
         "HANDOVER_GAP",
-        "MANIFEST_CHANGED"
+        "MANIFEST_CHANGED",
+        "UNEXPECTED_STOP"
       ],
       "entityIds": {
         "truck_id": "TRU-001",
@@ -99,6 +101,10 @@
         {
           "at": 5896800,
           "signalType": "ACCOUNT_TAKEOVER"
+        },
+        {
+          "at": 5915700,
+          "signalType": "UNEXPECTED_STOP"
         }
       ],
       "signals": [
@@ -141,6 +147,14 @@
           "at": 5896800,
           "facilityId": null,
           "facilityName": null
+        },
+        {
+          "signalType": "UNEXPECTED_STOP",
+          "contribution": 0.6,
+          "reliability": 0.6,
+          "at": 5915700,
+          "facilityId": null,
+          "facilityName": null
         }
       ],
       "sites": [
@@ -150,7 +164,7 @@
           "signalCount": 1
         }
       ],
-      "unsitedSignalCount": 4,
+      "unsitedSignalCount": 5,
       "siteSpread": "PARTLY_UNSITED",
       "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
       "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
