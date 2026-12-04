@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-04T07:59:47.023Z",
+  "exported_at": "2026-12-04T20:56:52.132Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 6307200
+    "sim_time_seconds_from_genesis": 6350400
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -21,7 +21,7 @@
   },
   "observation": {
     "id": "MO-0130",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "MO_VARIANT",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED+SEAL_MISMATCH+STAGED_BREAKDOWN",
@@ -31,7 +31,7 @@
     "recurrence_count": 1,
     "first_observed_at": 6299100,
     "opened_at": 6303300,
-    "last_observed_at": 6307200,
+    "last_observed_at": 6309600,
     "related_pattern_id": "FFT-003",
     "signal_types": [
       "EQUIPMENT_CARRIER_MISMATCH",
@@ -52,7 +52,7 @@
     "context": {
       "kind": "fraud-watch-mo.v1",
       "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-      "status": "NEW",
+      "status": "DISMISSED",
       "classification": "MO_VARIANT",
       "title": "Possible Carrier Identity Takeover",
       "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED+SEAL_MISMATCH+STAGED_BREAKDOWN",
@@ -62,7 +62,7 @@
       "recurrenceCount": 1,
       "firstObservedAt": 6299100,
       "openedAt": 6303300,
-      "lastObservedAt": 6307200,
+      "lastObservedAt": 6309600,
       "relatedPatternId": "FFT-003",
       "signalTypes": [
         "EQUIPMENT_CARRIER_MISMATCH",
