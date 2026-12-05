@@ -1,6 +1,6 @@
 {
   "schema_version": "candidate-export-manifest.v1",
-  "exported_at": "2026-12-04T20:56:52.132Z",
+  "exported_at": "2026-12-05T07:57:40.495Z",
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
     "authenticity": "unverified_export",
@@ -112,6 +112,16 @@
       "id": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
       "lifecycle_state": "DISCOVERED",
       "file": "candidate-mo-6b1d60a95d9edbd407b93db1f55c37b2.json"
+    },
+    {
+      "id": "fraud-watch:FALSE_MILESTONE_STAMP+GPS_SIGNAL_LOST+HANDOVER_GAP",
+      "lifecycle_state": "DISCOVERED",
+      "file": "candidate-mo-90063c384bb94da68ff4c99b712afad2.json"
+    },
+    {
+      "id": "fraud-watch:ROUTE_DEVIATION+SEAL_MISMATCH",
+      "lifecycle_state": "DISCOVERED",
+      "file": "candidate-mo-e145aadf61e1fb445d501e633eb3b5d3.json"
     },
     {
       "id": "MO-0001",
@@ -897,6 +907,30 @@
       "id": "MO-0131",
       "classification": "KNOWN_MO",
       "file": "mo-observation-bb494d58a1b93e8d2b2e41ee92650723.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0132",
+      "classification": "POTENTIAL_NEW_MO",
+      "file": "mo-observation-b5d8b2b7ecff2d684a05d65e4517670a.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0133",
+      "classification": "KNOWN_MO",
+      "file": "mo-observation-3a3c9359b877add81dc8a505499450e1.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0134",
+      "classification": "KNOWN_MO",
+      "file": "mo-observation-ef875fb02ef0aa3258d2d90fa8efc91a.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0135",
+      "classification": "POTENTIAL_NEW_MO",
+      "file": "mo-observation-0c02ed5daecd1de4d5da0a64fe561970.json",
       "schema_version": "mo-observation.v1"
     }
   ]

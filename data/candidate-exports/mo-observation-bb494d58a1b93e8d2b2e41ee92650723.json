@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-04T20:56:52.132Z",
+  "exported_at": "2026-12-05T07:57:40.495Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 6350400
+    "sim_time_seconds_from_genesis": 6393600
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -21,7 +21,7 @@
   },
   "observation": {
     "id": "MO-0131",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Transport Document Fraud",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+ROUTE_DEVIATION",
@@ -31,7 +31,7 @@
     "recurrence_count": 5,
     "first_observed_at": 6341700,
     "opened_at": 6345000,
-    "last_observed_at": 6350400,
+    "last_observed_at": 6351900,
     "related_pattern_id": "FFT-010",
     "signal_types": [
       "FALSE_MILESTONE_STAMP",
@@ -51,7 +51,7 @@
     "context": {
       "kind": "fraud-watch-mo.v1",
       "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-      "status": "NEW",
+      "status": "DISMISSED",
       "classification": "KNOWN_MO",
       "title": "Possible Transport Document Fraud",
       "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+ROUTE_DEVIATION",
@@ -61,7 +61,7 @@
       "recurrenceCount": 5,
       "firstObservedAt": 6341700,
       "openedAt": 6345000,
-      "lastObservedAt": 6350400,
+      "lastObservedAt": 6351900,
       "relatedPatternId": "FFT-010",
       "signalTypes": [
         "FALSE_MILESTONE_STAMP",
