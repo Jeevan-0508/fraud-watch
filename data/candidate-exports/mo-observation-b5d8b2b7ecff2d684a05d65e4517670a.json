@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-05T07:57:40.495Z",
+  "exported_at": "2026-12-05T20:38:14.664Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 6393600
+    "sim_time_seconds_from_genesis": 6436800
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,13 +25,13 @@
     "classification": "POTENTIAL_NEW_MO",
     "title": "Possible Fictitious Pickup",
     "signature": "FALSE_MILESTONE_STAMP+GPS_SIGNAL_LOST+HANDOVER_GAP",
-    "correlation_index": 27,
+    "correlation_index": 13,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
-    "confidence_band": "WATCH",
+    "confidence_band": "MINIMAL",
     "recurrence_count": 3,
     "first_observed_at": 6353741,
     "opened_at": 6354900,
-    "last_observed_at": 6393600,
+    "last_observed_at": 6419400,
     "related_pattern_id": "FFT-004",
     "signal_types": [
       "FALSE_MILESTONE_STAMP",
@@ -41,7 +41,7 @@
       "ROUTE_DEVIATION",
       "SEAL_MISMATCH"
     ],
-    "signal_count": 6,
+    "signal_count": 7,
     "entity_ids": {
       "truck_id": "TRU-017",
       "driver_id": "DRI-022",
@@ -58,13 +58,13 @@
       "classification": "POTENTIAL_NEW_MO",
       "title": "Possible Fictitious Pickup",
       "signature": "FALSE_MILESTONE_STAMP+GPS_SIGNAL_LOST+HANDOVER_GAP",
-      "correlationIndex": 27,
+      "correlationIndex": 13,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-      "confidenceBand": "WATCH",
+      "confidenceBand": "MINIMAL",
       "recurrenceCount": 3,
       "firstObservedAt": 6353741,
       "openedAt": 6354900,
-      "lastObservedAt": 6393600,
+      "lastObservedAt": 6419400,
       "relatedPatternId": "FFT-004",
       "signalTypes": [
         "FALSE_MILESTONE_STAMP",
@@ -105,6 +105,10 @@
         {
           "at": 6387600,
           "signalType": "SEAL_MISMATCH"
+        },
+        {
+          "at": 6412500,
+          "signalType": "HANDOVER_GAP"
         }
       ],
       "signals": [
@@ -155,6 +159,14 @@
           "at": 6387600,
           "facilityId": null,
           "facilityName": null
+        },
+        {
+          "signalType": "HANDOVER_GAP",
+          "contribution": 1.1,
+          "reliability": 0.55,
+          "at": 6412500,
+          "facilityId": null,
+          "facilityName": null
         }
       ],
       "sites": [
@@ -174,7 +186,7 @@
           "signalCount": 1
         }
       ],
-      "unsitedSignalCount": 2,
+      "unsitedSignalCount": 3,
       "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
       "classificationReason": "TOO_FEW_SIGHTINGS",
       "classificationReasonNote": "seen before but fewer times than the familiarity floor, so the sighting count says nothing either way. Its vocabulary overlap may be wide; on this branch it was not consulted.",

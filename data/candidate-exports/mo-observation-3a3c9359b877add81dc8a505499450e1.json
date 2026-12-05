@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-05T07:57:40.495Z",
+  "exported_at": "2026-12-05T20:38:14.664Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 6393600
+    "sim_time_seconds_from_genesis": 6436800
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,22 +25,23 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "DUPLICATE_ASSET_ID+SEAL_MISMATCH",
-    "correlation_index": 6,
+    "correlation_index": 13,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
     "confidence_band": "MINIMAL",
     "recurrence_count": 6,
     "first_observed_at": 6357300,
     "opened_at": 6362100,
-    "last_observed_at": 6393600,
+    "last_observed_at": 6416400,
     "related_pattern_id": "FFT-003",
     "signal_types": [
       "DRIVER_CHANGED",
       "DUPLICATE_ASSET_ID",
       "EQUIPMENT_CARRIER_MISMATCH",
+      "HANDOVER_GAP",
       "MANIFEST_CHANGED",
       "SEAL_MISMATCH"
     ],
-    "signal_count": 5,
+    "signal_count": 6,
     "entity_ids": {
       "truck_id": "TRU-006",
       "driver_id": "DRI-002",
@@ -57,18 +58,19 @@
       "classification": "KNOWN_MO",
       "title": "Possible Carrier Identity Takeover",
       "signature": "DUPLICATE_ASSET_ID+SEAL_MISMATCH",
-      "correlationIndex": 6,
+      "correlationIndex": 13,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
       "confidenceBand": "MINIMAL",
       "recurrenceCount": 6,
       "firstObservedAt": 6357300,
       "openedAt": 6362100,
-      "lastObservedAt": 6393600,
+      "lastObservedAt": 6416400,
       "relatedPatternId": "FFT-003",
       "signalTypes": [
         "DRIVER_CHANGED",
         "DUPLICATE_ASSET_ID",
         "EQUIPMENT_CARRIER_MISMATCH",
+        "HANDOVER_GAP",
         "MANIFEST_CHANGED",
         "SEAL_MISMATCH"
       ],
@@ -99,6 +101,10 @@
         {
           "at": 6390600,
           "signalType": "DRIVER_CHANGED"
+        },
+        {
+          "at": 6409500,
+          "signalType": "HANDOVER_GAP"
         }
       ],
       "signals": [
@@ -141,6 +147,14 @@
           "at": 6390600,
           "facilityId": "FAC-001",
           "facilityName": "North Gate"
+        },
+        {
+          "signalType": "HANDOVER_GAP",
+          "contribution": 1.1,
+          "reliability": 0.55,
+          "at": 6409500,
+          "facilityId": "FAC-016",
+          "facilityName": "Inland Depot West"
         }
       ],
       "sites": [
@@ -148,10 +162,15 @@
           "facilityId": "FAC-001",
           "facilityName": "North Gate",
           "signalCount": 1
+        },
+        {
+          "facilityId": "FAC-016",
+          "facilityName": "Inland Depot West",
+          "signalCount": 1
         }
       ],
       "unsitedSignalCount": 4,
-      "siteSpread": "PARTLY_UNSITED",
+      "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
       "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
       "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
       "relatedPatterns": [
@@ -168,6 +187,18 @@
           ]
         },
         {
+          "id": "FFT-004",
+          "name": "Fictitious Pickup",
+          "votes": 5,
+          "keywords": [
+            "cargo",
+            "collection",
+            "deception",
+            "load theft",
+            "pickup"
+          ]
+        },
+        {
           "id": "FFT-008",
           "name": "GPS Spoofing and Telematics Manipulation",
           "votes": 5,
@@ -178,20 +209,11 @@
             "telemat",
             "tracker"
           ]
-        },
-        {
-          "id": "FFT-002",
-          "name": "Phantom Carrier",
-          "votes": 2,
-          "keywords": [
-            "identity",
-            "phantom"
-          ]
         }
       ],
       "resemblanceNotes": [
         "This signal combination has recurred, and shares most vocabulary with Carrier Identity Takeover (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
-        "Shares some vocabulary with: GPS Spoofing and Telematics Manipulation, Phantom Carrier.",
+        "Shares some vocabulary with: Fictitious Pickup, GPS Spoofing and Telematics Manipulation.",
         "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
       ],
       "legitimateExplanations": [
