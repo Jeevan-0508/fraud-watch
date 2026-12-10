@@ -1,6 +1,6 @@
 {
   "schema_version": "candidate-export-manifest.v1",
-  "exported_at": "2026-12-09T11:36:54.488Z",
+  "exported_at": "2026-12-10T03:15:52.452Z",
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
     "authenticity": "unverified_export",
@@ -967,6 +967,30 @@
       "id": "MO-0141",
       "classification": "KNOWN_MO",
       "file": "mo-observation-9142521ee9206f1a00a9f48889c56b34.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0142",
+      "classification": "KNOWN_MO",
+      "file": "mo-observation-293c84f130becceae5faa78b1be74aa3.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0143",
+      "classification": "MO_VARIANT",
+      "file": "mo-observation-46ce1fa8678e02807abe3cc730c1cae2.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0144",
+      "classification": "KNOWN_MO",
+      "file": "mo-observation-74222a7c4c5bb130e539b59d04423756.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0145",
+      "classification": "KNOWN_MO",
+      "file": "mo-observation-378b39c35f9fb7e78e3f8df9f3cfc84b.json",
       "schema_version": "mo-observation.v1"
     }
   ]
