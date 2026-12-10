@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-10T03:15:52.452Z",
+  "exported_at": "2026-12-10T22:59:10.774Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 6825600
+    "sim_time_seconds_from_genesis": 6890400
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -21,17 +21,17 @@
   },
   "observation": {
     "id": "MO-0143",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "MO_VARIANT",
     "title": "Possible Fictitious Pickup",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+TRAILER_SWAPPED",
-    "correlation_index": 19,
+    "correlation_index": 6,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
     "confidence_band": "MINIMAL",
     "recurrence_count": 1,
     "first_observed_at": 6804300,
     "opened_at": 6805800,
-    "last_observed_at": 6825600,
+    "last_observed_at": 6839100,
     "related_pattern_id": "FFT-004",
     "signal_types": [
       "FALSE_MILESTONE_STAMP",
@@ -40,7 +40,7 @@
       "TRAILER_SWAPPED",
       "UNEXPECTED_STOP"
     ],
-    "signal_count": 7,
+    "signal_count": 8,
     "entity_ids": {
       "truck_id": "TRU-024",
       "driver_id": "DRI-027",
@@ -53,17 +53,17 @@
     "context": {
       "kind": "fraud-watch-mo.v1",
       "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-      "status": "NEW",
+      "status": "DISMISSED",
       "classification": "MO_VARIANT",
       "title": "Possible Fictitious Pickup",
       "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+TRAILER_SWAPPED",
-      "correlationIndex": 19,
+      "correlationIndex": 6,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
       "confidenceBand": "MINIMAL",
       "recurrenceCount": 1,
       "firstObservedAt": 6804300,
       "openedAt": 6805800,
-      "lastObservedAt": 6825600,
+      "lastObservedAt": 6839100,
       "relatedPatternId": "FFT-004",
       "signalTypes": [
         "FALSE_MILESTONE_STAMP",
@@ -107,6 +107,10 @@
         {
           "at": 6825300,
           "signalType": "STAGED_BREAKDOWN"
+        },
+        {
+          "at": 6832200,
+          "signalType": "TRAILER_SWAPPED"
         }
       ],
       "signals": [
@@ -165,6 +169,14 @@
           "at": 6825300,
           "facilityId": "FAC-002",
           "facilityName": "South Gate"
+        },
+        {
+          "signalType": "TRAILER_SWAPPED",
+          "contribution": 0.5,
+          "reliability": 0.5,
+          "at": 6832200,
+          "facilityId": "FAC-026",
+          "facilityName": "Yard 7 (transit north)"
         }
       ],
       "sites": [
@@ -172,10 +184,15 @@
           "facilityId": "FAC-002",
           "facilityName": "South Gate",
           "signalCount": 3
+        },
+        {
+          "facilityId": "FAC-026",
+          "facilityName": "Yard 7 (transit north)",
+          "signalCount": 1
         }
       ],
       "unsitedSignalCount": 4,
-      "siteSpread": "PARTLY_UNSITED",
+      "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
       "classificationReason": "VOCABULARY_SHARED_AT_FIRST_SIGHTING",
       "classificationReasonNote": "first sighting of this combination, and its vocabulary overlap with the top-ranked pattern is at or above the declared floor.",
       "relatedPatterns": [
