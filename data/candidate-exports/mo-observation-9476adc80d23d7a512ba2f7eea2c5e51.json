@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-10T22:59:10.774Z",
+  "exported_at": "2026-12-11T15:18:44.399Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 6890400
+    "sim_time_seconds_from_genesis": 6955200
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -21,26 +21,27 @@
   },
   "observation": {
     "id": "MO-0147",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED",
-    "correlation_index": 19,
+    "correlation_index": 6,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
     "confidence_band": "MINIMAL",
     "recurrence_count": 6,
     "first_observed_at": 6870892,
     "opened_at": 6872700,
-    "last_observed_at": 6890400,
+    "last_observed_at": 6906900,
     "related_pattern_id": "FFT-003",
     "signal_types": [
       "EQUIPMENT_CARRIER_MISMATCH",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
       "MANIFEST_CHANGED",
-      "TRAILER_SWAPPED"
+      "TRAILER_SWAPPED",
+      "UNEXPECTED_STOP"
     ],
-    "signal_count": 6,
+    "signal_count": 8,
     "entity_ids": {
       "truck_id": "TRU-001",
       "driver_id": "DRI-012",
@@ -53,24 +54,25 @@
     "context": {
       "kind": "fraud-watch-mo.v1",
       "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-      "status": "NEW",
+      "status": "DISMISSED",
       "classification": "KNOWN_MO",
       "title": "Possible Carrier Identity Takeover",
       "signature": "EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED",
-      "correlationIndex": 19,
+      "correlationIndex": 6,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
       "confidenceBand": "MINIMAL",
       "recurrenceCount": 6,
       "firstObservedAt": 6870892,
       "openedAt": 6872700,
-      "lastObservedAt": 6890400,
+      "lastObservedAt": 6906900,
       "relatedPatternId": "FFT-003",
       "signalTypes": [
         "EQUIPMENT_CARRIER_MISMATCH",
         "FALSE_MILESTONE_STAMP",
         "HANDOVER_GAP",
         "MANIFEST_CHANGED",
-        "TRAILER_SWAPPED"
+        "TRAILER_SWAPPED",
+        "UNEXPECTED_STOP"
       ],
       "entityIds": {
         "truck_id": "TRU-001",
@@ -102,6 +104,14 @@
         },
         {
           "at": 6889200,
+          "signalType": "TRAILER_SWAPPED"
+        },
+        {
+          "at": 6898800,
+          "signalType": "UNEXPECTED_STOP"
+        },
+        {
+          "at": 6900000,
           "signalType": "TRAILER_SWAPPED"
         }
       ],
@@ -153,6 +163,22 @@
           "at": 6889200,
           "facilityId": "FAC-016",
           "facilityName": "Inland Depot West"
+        },
+        {
+          "signalType": "UNEXPECTED_STOP",
+          "contribution": 0.6,
+          "reliability": 0.6,
+          "at": 6898800,
+          "facilityId": null,
+          "facilityName": null
+        },
+        {
+          "signalType": "TRAILER_SWAPPED",
+          "contribution": 0.5,
+          "reliability": 0.5,
+          "at": 6900000,
+          "facilityId": "FAC-001",
+          "facilityName": "North Gate"
         }
       ],
       "sites": [
@@ -162,12 +188,17 @@
           "signalCount": 2
         },
         {
+          "facilityId": "FAC-001",
+          "facilityName": "North Gate",
+          "signalCount": 1
+        },
+        {
           "facilityId": "FAC-016",
           "facilityName": "Inland Depot West",
           "signalCount": 1
         }
       ],
-      "unsitedSignalCount": 3,
+      "unsitedSignalCount": 4,
       "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
       "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
       "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
