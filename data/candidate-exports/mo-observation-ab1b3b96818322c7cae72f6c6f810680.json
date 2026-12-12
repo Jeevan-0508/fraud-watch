@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-11T15:18:44.399Z",
+  "exported_at": "2026-12-12T09:42:30.221Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 6955200
+    "sim_time_seconds_from_genesis": 7020000
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
