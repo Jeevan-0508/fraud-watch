@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-13T12:50:59.077Z",
+  "exported_at": "2026-12-13T21:51:43.434Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 7106400
+    "sim_time_seconds_from_genesis": 7149600
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,13 +25,13 @@
     "classification": "KNOWN_MO",
     "title": "Possible Phantom Carrier",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-    "correlation_index": 12,
+    "correlation_index": 13,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
     "confidence_band": "MINIMAL",
     "recurrence_count": 12,
     "first_observed_at": 7045609,
     "opened_at": 7052100,
-    "last_observed_at": 7106400,
+    "last_observed_at": 7125000,
     "related_pattern_id": "FFT-002",
     "signal_types": [
       "CARRIER_UNRESPONSIVE",
@@ -40,7 +40,7 @@
       "MANIFEST_CHANGED",
       "UNEXPECTED_STOP"
     ],
-    "signal_count": 7,
+    "signal_count": 8,
     "entity_ids": {
       "truck_id": "TRU-021",
       "driver_id": "DRI-030",
@@ -57,13 +57,13 @@
       "classification": "KNOWN_MO",
       "title": "Possible Phantom Carrier",
       "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-      "correlationIndex": 12,
+      "correlationIndex": 13,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
       "confidenceBand": "MINIMAL",
       "recurrenceCount": 12,
       "firstObservedAt": 7045609,
       "openedAt": 7052100,
-      "lastObservedAt": 7106400,
+      "lastObservedAt": 7125000,
       "relatedPatternId": "FFT-002",
       "signalTypes": [
         "CARRIER_UNRESPONSIVE",
@@ -107,6 +107,10 @@
         {
           "at": 7101300,
           "signalType": "CARRIER_UNRESPONSIVE"
+        },
+        {
+          "at": 7118100,
+          "signalType": "HANDOVER_GAP"
         }
       ],
       "signals": [
@@ -165,10 +169,18 @@
           "at": 7101300,
           "facilityId": null,
           "facilityName": null
+        },
+        {
+          "signalType": "HANDOVER_GAP",
+          "contribution": 1.1,
+          "reliability": 0.55,
+          "at": 7118100,
+          "facilityId": null,
+          "facilityName": null
         }
       ],
       "sites": [],
-      "unsitedSignalCount": 7,
+      "unsitedSignalCount": 8,
       "siteSpread": "UNSITED",
       "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
       "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
