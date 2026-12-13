@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-13T04:36:37.323Z",
+  "exported_at": "2026-12-13T12:50:59.077Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 7084800
+    "sim_time_seconds_from_genesis": 7106400
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -23,23 +23,24 @@
     "id": "MO-0149",
     "status": "NEW",
     "classification": "KNOWN_MO",
-    "title": "Possible Transport Document Fraud",
+    "title": "Possible Phantom Carrier",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-    "correlation_index": 7,
+    "correlation_index": 12,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
     "confidence_band": "MINIMAL",
     "recurrence_count": 12,
     "first_observed_at": 7045609,
     "opened_at": 7052100,
-    "last_observed_at": 7071000,
-    "related_pattern_id": "FFT-010",
+    "last_observed_at": 7106400,
+    "related_pattern_id": "FFT-002",
     "signal_types": [
+      "CARRIER_UNRESPONSIVE",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
       "MANIFEST_CHANGED",
       "UNEXPECTED_STOP"
     ],
-    "signal_count": 5,
+    "signal_count": 7,
     "entity_ids": {
       "truck_id": "TRU-021",
       "driver_id": "DRI-030",
@@ -54,17 +55,18 @@
       "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
       "status": "NEW",
       "classification": "KNOWN_MO",
-      "title": "Possible Transport Document Fraud",
+      "title": "Possible Phantom Carrier",
       "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-      "correlationIndex": 7,
+      "correlationIndex": 12,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
       "confidenceBand": "MINIMAL",
       "recurrenceCount": 12,
       "firstObservedAt": 7045609,
       "openedAt": 7052100,
-      "lastObservedAt": 7071000,
-      "relatedPatternId": "FFT-010",
+      "lastObservedAt": 7106400,
+      "relatedPatternId": "FFT-002",
       "signalTypes": [
+        "CARRIER_UNRESPONSIVE",
         "FALSE_MILESTONE_STAMP",
         "HANDOVER_GAP",
         "MANIFEST_CHANGED",
@@ -97,6 +99,14 @@
         {
           "at": 7069500,
           "signalType": "UNEXPECTED_STOP"
+        },
+        {
+          "at": 7089900,
+          "signalType": "HANDOVER_GAP"
+        },
+        {
+          "at": 7101300,
+          "signalType": "CARRIER_UNRESPONSIVE"
         }
       ],
       "signals": [
@@ -139,14 +149,54 @@
           "at": 7069500,
           "facilityId": null,
           "facilityName": null
+        },
+        {
+          "signalType": "HANDOVER_GAP",
+          "contribution": 1.1,
+          "reliability": 0.55,
+          "at": 7089900,
+          "facilityId": null,
+          "facilityName": null
+        },
+        {
+          "signalType": "CARRIER_UNRESPONSIVE",
+          "contribution": 1,
+          "reliability": 0.5,
+          "at": 7101300,
+          "facilityId": null,
+          "facilityName": null
         }
       ],
       "sites": [],
-      "unsitedSignalCount": 5,
+      "unsitedSignalCount": 7,
       "siteSpread": "UNSITED",
       "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
       "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
       "relatedPatterns": [
+        {
+          "id": "FFT-002",
+          "name": "Phantom Carrier",
+          "votes": 5,
+          "keywords": [
+            "carrier",
+            "fictitious",
+            "ghost",
+            "non-existent",
+            "phantom"
+          ]
+        },
+        {
+          "id": "FFT-004",
+          "name": "Fictitious Pickup",
+          "votes": 5,
+          "keywords": [
+            "collection",
+            "deception",
+            "fictitious",
+            "load theft",
+            "pickup"
+          ]
+        },
         {
           "id": "FFT-010",
           "name": "Transport Document Fraud",
@@ -158,62 +208,33 @@
             "forgery",
             "proof of delivery"
           ]
-        },
-        {
-          "id": "FFT-004",
-          "name": "Fictitious Pickup",
-          "votes": 4,
-          "keywords": [
-            "collection",
-            "deception",
-            "load theft",
-            "pickup"
-          ]
-        },
-        {
-          "id": "FFT-001",
-          "name": "Double Brokering",
-          "votes": 1,
-          "keywords": [
-            "broker"
-          ]
         }
       ],
       "resemblanceNotes": [
-        "This signal combination has recurred, and shares most vocabulary with Transport Document Fraud (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
-        "Shares some vocabulary with: Fictitious Pickup, Double Brokering.",
+        "This signal combination has recurred, and shares most vocabulary with Phantom Carrier (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
+        "Shares some vocabulary with: Fictitious Pickup, Transport Document Fraud.",
         "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
       ],
       "legitimateExplanations": [
         {
-          "title": "An unattributable delivery signature.",
-          "actually": "Genuine receipt by agency staff, a temporary worker, or a third-party site operator whom the consignee does not have on record.",
-          "ruleOut": "Ask the consignee who was actually on site in that window rather than only whether the name is on the authorised list."
+          "title": "A newly registered company with no transport history bidding on freight.",
+          "actually": "A genuine new entrant, or a newly incorporated vehicle of an existing operator restructuring its business.",
+          "ruleOut": "Verify operating authority directly with the issuing authority, confirm insurance with the insurer, and confirm that declared equipment exists and is registered to the entity. A real new entrant passes all three; a phantom fails at least one."
         },
         {
-          "title": "Handwritten annotations added to a consignment note.",
-          "actually": "Legitimate reservations recorded at handover, which is exactly what the document is designed for.",
-          "ruleOut": "Establish when the annotation was made and by whom. Contemporaneous reservations are the correct use of the document; retrospective additions are not."
-        },
-        {
-          "title": "The same reference appearing twice.",
-          "actually": "A split delivery, a re-delivery after a failed attempt, or a documented partial movement.",
-          "ruleOut": "Check whether the duplication is explained by a recorded split or re-delivery event before treating it as reuse."
-        },
-        {
-          "title": "A milestone or delivery stamp has no matching independent gate record.",
-          "actually": "An asynchronous feed, a documented manual exception, a site-system outage or a legitimate handover outside the normal system path.",
-          "ruleOut": "Check the outage and exception logs, obtain the original CMR or consignee confirmation and record the reconciliation result before calling the stamp false."
+          "title": "A shared or serviced office address.",
+          "actually": "Small legitimate hauliers and freight agents commonly use serviced offices while operating from a separate yard.",
+          "ruleOut": "Ask for the operational depot or parking location separately from the registered address, and verify that it exists and is capable of holding the declared fleet."
         }
       ],
       "countermeasures": [
         {
           "bucket": "detective",
-          "text": "Deduplicate delivery documents automatically by image hash and reference across movements and claims."
+          "text": "Automatically flag a first-time counterparty bidding on a load above a defined value threshold for manual release."
         },
         {
           "bucket": "responsive",
-          "text": "Secure the original document before any dispute is progressed, since the evidential value of a copy is limited."
+          "text": "Treat a non-contactable carrier holding loaded cargo as a theft in progress and escalate to law enforcement immediately rather than as a service failure."
         }
       ]
     }
