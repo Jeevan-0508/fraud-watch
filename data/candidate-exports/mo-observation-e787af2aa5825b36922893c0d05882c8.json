@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-18T05:32:27.817Z",
+  "exported_at": "2026-12-18T12:56:27.819Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 7495200
+    "sim_time_seconds_from_genesis": 7516800
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,13 +25,13 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-    "correlation_index": 82,
+    "correlation_index": 41,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
-    "confidence_band": "STRONG",
+    "confidence_band": "ELEVATED",
     "recurrence_count": 8,
     "first_observed_at": 7491936,
     "opened_at": 7493100,
-    "last_observed_at": 7495200,
+    "last_observed_at": 7496400,
     "related_pattern_id": "FFT-003",
     "signal_types": [
       "EQUIPMENT_CARRIER_MISMATCH",
@@ -54,13 +54,13 @@
       "classification": "KNOWN_MO",
       "title": "Possible Carrier Identity Takeover",
       "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-      "correlationIndex": 82,
+      "correlationIndex": 41,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-      "confidenceBand": "STRONG",
+      "confidenceBand": "ELEVATED",
       "recurrenceCount": 8,
       "firstObservedAt": 7491936,
       "openedAt": 7493100,
-      "lastObservedAt": 7495200,
+      "lastObservedAt": 7496400,
       "relatedPatternId": "FFT-003",
       "signalTypes": [
         "EQUIPMENT_CARRIER_MISMATCH",
