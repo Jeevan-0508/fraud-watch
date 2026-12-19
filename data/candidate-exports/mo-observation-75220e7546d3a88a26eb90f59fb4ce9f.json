@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-19T12:25:22.551Z",
+  "exported_at": "2026-12-19T21:26:31.460Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 7603200
+    "sim_time_seconds_from_genesis": 7646400
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,22 +25,24 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-    "correlation_index": 22,
+    "correlation_index": 12,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
-    "confidence_band": "WATCH",
+    "confidence_band": "MINIMAL",
     "recurrence_count": 9,
     "first_observed_at": 7557660,
     "opened_at": 7559100,
-    "last_observed_at": 7598100,
+    "last_observed_at": 7628700,
     "related_pattern_id": "FFT-003",
     "signal_types": [
       "ACCOUNT_TAKEOVER",
       "EQUIPMENT_CARRIER_MISMATCH",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
-      "MANIFEST_CHANGED"
+      "MANIFEST_CHANGED",
+      "STAGED_BREAKDOWN",
+      "UNEXPECTED_STOP"
     ],
-    "signal_count": 6,
+    "signal_count": 8,
     "entity_ids": {
       "truck_id": "TRU-011",
       "driver_id": "DRI-003",
@@ -57,20 +59,22 @@
       "classification": "KNOWN_MO",
       "title": "Possible Carrier Identity Takeover",
       "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-      "correlationIndex": 22,
+      "correlationIndex": 12,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-      "confidenceBand": "WATCH",
+      "confidenceBand": "MINIMAL",
       "recurrenceCount": 9,
       "firstObservedAt": 7557660,
       "openedAt": 7559100,
-      "lastObservedAt": 7598100,
+      "lastObservedAt": 7628700,
       "relatedPatternId": "FFT-003",
       "signalTypes": [
         "ACCOUNT_TAKEOVER",
         "EQUIPMENT_CARRIER_MISMATCH",
         "FALSE_MILESTONE_STAMP",
         "HANDOVER_GAP",
-        "MANIFEST_CHANGED"
+        "MANIFEST_CHANGED",
+        "STAGED_BREAKDOWN",
+        "UNEXPECTED_STOP"
       ],
       "entityIds": {
         "truck_id": "TRU-011",
@@ -103,6 +107,14 @@
         {
           "at": 7591200,
           "signalType": "ACCOUNT_TAKEOVER"
+        },
+        {
+          "at": 7623573,
+          "signalType": "UNEXPECTED_STOP"
+        },
+        {
+          "at": 7623600,
+          "signalType": "STAGED_BREAKDOWN"
         }
       ],
       "signals": [
@@ -153,9 +165,30 @@
           "at": 7591200,
           "facilityId": "FAC-019",
           "facilityName": "East Border Gate"
+        },
+        {
+          "signalType": "UNEXPECTED_STOP",
+          "contribution": 0.6,
+          "reliability": 0.6,
+          "at": 7623573,
+          "facilityId": "FAC-009",
+          "facilityName": "Inland Depot Sud"
+        },
+        {
+          "signalType": "STAGED_BREAKDOWN",
+          "contribution": 1,
+          "reliability": 0.5,
+          "at": 7623600,
+          "facilityId": "FAC-009",
+          "facilityName": "Inland Depot Sud"
         }
       ],
       "sites": [
+        {
+          "facilityId": "FAC-009",
+          "facilityName": "Inland Depot Sud",
+          "signalCount": 2
+        },
         {
           "facilityId": "FAC-018",
           "facilityName": "Central Gate",
