@@ -1,6 +1,6 @@
 {
   "schema_version": "candidate-export-manifest.v1",
-  "exported_at": "2026-12-26T06:06:45.125Z",
+  "exported_at": "2026-12-26T13:21:08.301Z",
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
     "authenticity": "unverified_export",
@@ -132,6 +132,11 @@
       "id": "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED+UNEXPECTED_STOP",
       "lifecycle_state": "DISCOVERED",
       "file": "candidate-mo-34157de6fe6732aeac7d52d05676583f.json"
+    },
+    {
+      "id": "fraud-watch:DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
+      "lifecycle_state": "DISCOVERED",
+      "file": "candidate-mo-20c48006e860556160906bd269b0f0f0.json"
     },
     {
       "id": "MO-0001",
@@ -1163,6 +1168,12 @@
       "id": "MO-0172",
       "classification": "KNOWN_MO",
       "file": "mo-observation-417ddc9d5f0f2c32ad7cb0334f5d0c4c.json",
+      "schema_version": "mo-observation.v1"
+    },
+    {
+      "id": "MO-0173",
+      "classification": "POTENTIAL_NEW_MO",
+      "file": "mo-observation-44ed2c2aa4abc206a8291be1e304e7a7.json",
       "schema_version": "mo-observation.v1"
     }
   ]
