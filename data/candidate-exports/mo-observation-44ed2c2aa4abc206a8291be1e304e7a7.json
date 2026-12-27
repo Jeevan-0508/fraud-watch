@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-26T21:58:43.521Z",
+  "exported_at": "2026-12-27T05:56:03.022Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 8229600
+    "sim_time_seconds_from_genesis": 8251200
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,13 +25,13 @@
     "classification": "POTENTIAL_NEW_MO",
     "title": "Possible Phantom Carrier",
     "signature": "DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-    "correlation_index": 12,
+    "correlation_index": 23,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
-    "confidence_band": "MINIMAL",
+    "confidence_band": "WATCH",
     "recurrence_count": 3,
     "first_observed_at": 8199300,
     "opened_at": 8202600,
-    "last_observed_at": 8229600,
+    "last_observed_at": 8245500,
     "related_pattern_id": "FFT-002",
     "signal_types": [
       "CARRIER_UNRESPONSIVE",
@@ -39,7 +39,7 @@
       "STAGED_BREAKDOWN",
       "UNEXPECTED_STOP"
     ],
-    "signal_count": 4,
+    "signal_count": 5,
     "entity_ids": {
       "truck_id": "TRU-012",
       "driver_id": "DRI-016",
@@ -56,13 +56,13 @@
       "classification": "POTENTIAL_NEW_MO",
       "title": "Possible Phantom Carrier",
       "signature": "DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-      "correlationIndex": 12,
+      "correlationIndex": 23,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-      "confidenceBand": "MINIMAL",
+      "confidenceBand": "WATCH",
       "recurrenceCount": 3,
       "firstObservedAt": 8199300,
       "openedAt": 8202600,
-      "lastObservedAt": 8229600,
+      "lastObservedAt": 8245500,
       "relatedPatternId": "FFT-002",
       "signalTypes": [
         "CARRIER_UNRESPONSIVE",
@@ -93,6 +93,10 @@
         {
           "at": 8229600,
           "signalType": "CARRIER_UNRESPONSIVE"
+        },
+        {
+          "at": 8242200,
+          "signalType": "DUPLICATE_ASSET_ID"
         }
       ],
       "signals": [
@@ -127,6 +131,14 @@
           "at": 8229600,
           "facilityId": "FAC-010",
           "facilityName": "East Gate"
+        },
+        {
+          "signalType": "DUPLICATE_ASSET_ID",
+          "contribution": 2,
+          "reliability": 0.65,
+          "at": 8242200,
+          "facilityId": null,
+          "facilityName": null
         }
       ],
       "sites": [
@@ -136,7 +148,7 @@
           "signalCount": 1
         }
       ],
-      "unsitedSignalCount": 3,
+      "unsitedSignalCount": 4,
       "siteSpread": "PARTLY_UNSITED",
       "classificationReason": "TOO_FEW_SIGHTINGS",
       "classificationReasonNote": "seen before but fewer times than the familiarity floor, so the sighting count says nothing either way. Its vocabulary overlap may be wide; on this branch it was not consulted.",

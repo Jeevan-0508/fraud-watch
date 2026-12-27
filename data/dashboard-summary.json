@@ -1,9 +1,9 @@
 {
   "simulation": {
     "day": 96,
-    "timeOfDay": "06:00:00",
-    "shift": "morning",
-    "absSeconds": 8229600
+    "timeOfDay": "12:00:00",
+    "shift": "peak",
+    "absSeconds": 8251200
   },
   "world": {
     "status": "AUTONOMOUS",
@@ -17,162 +17,162 @@
     },
     "totalEntities": 146,
     "activeShipments": 20,
-    "activeSignals": 5,
-    "openInvestigations": 1,
+    "activeSignals": 8,
+    "openInvestigations": 2,
     "closedInvestigations": 172,
-    "totalCases": 173,
-    "incidents": 1,
-    "networkActivityTotal": 373975
+    "totalCases": 174,
+    "incidents": 0,
+    "networkActivityTotal": 375106
   },
   "recentEvents": [
     {
-      "id": "EV-373960",
-      "timestamp": 8229600,
+      "id": "EV-375083",
+      "timestamp": 8251200,
+      "type": "TRUCK_DEPARTED",
+      "severity": "info",
+      "entityId": "TRU-015"
+    },
+    {
+      "id": "EV-375084",
+      "timestamp": 8251200,
       "type": "DRIVER_CHECKED_IN",
       "severity": "info",
-      "entityId": "TRU-019"
+      "entityId": "TRU-006"
     },
     {
-      "id": "EV-373961",
-      "timestamp": 8229600,
-      "type": "SHIP_DEPARTED",
+      "id": "EV-375085",
+      "timestamp": 8251200,
+      "type": "ROUTE_ASSIGNED",
       "severity": "info",
-      "entityId": "TRU-005"
+      "entityId": "TRU-017"
     },
     {
-      "id": "EV-373962",
-      "timestamp": 8229600,
+      "id": "EV-375086",
+      "timestamp": 8251200,
       "type": "WAREHOUSE_LOADED",
-      "severity": "info",
-      "entityId": "TRU-023"
-    },
-    {
-      "id": "EV-373963",
-      "timestamp": 8229600,
-      "type": "WAREHOUSE_LOADED",
-      "severity": "info",
-      "entityId": "TRU-011"
-    },
-    {
-      "id": "EV-373964",
-      "timestamp": 8229600,
-      "type": "DRIVER_CHECKED_IN",
-      "severity": "info",
-      "entityId": "TRU-019"
-    },
-    {
-      "id": "EV-373965",
-      "timestamp": 8229600,
-      "type": "CONTAINER_MOVED",
       "severity": "info",
       "entityId": "TRU-021"
     },
     {
-      "id": "EV-373966",
-      "timestamp": 8229600,
+      "id": "EV-375087",
+      "timestamp": 8251200,
+      "type": "DRIVER_CHECKED_OUT",
+      "severity": "info",
+      "entityId": "TRU-003"
+    },
+    {
+      "id": "EV-375088",
+      "timestamp": 8251200,
+      "type": "WAREHOUSE_LOADED",
+      "severity": "info",
+      "entityId": "TRU-020"
+    },
+    {
+      "id": "EV-375089",
+      "timestamp": 8251200,
+      "type": "DEPOT_TRANSFER",
+      "severity": "info",
+      "entityId": "TRU-010"
+    },
+    {
+      "id": "EV-375090",
+      "timestamp": 8251200,
+      "type": "WAREHOUSE_UNLOADED",
+      "severity": "info",
+      "entityId": "TRU-008"
+    },
+    {
+      "id": "EV-375091",
+      "timestamp": 8251200,
+      "type": "DEPOT_TRANSFER",
+      "severity": "info",
+      "entityId": "TRU-021"
+    },
+    {
+      "id": "EV-375092",
+      "timestamp": 8251200,
+      "type": "CONTAINER_MOVED",
+      "severity": "info",
+      "entityId": "TRU-019"
+    },
+    {
+      "id": "EV-375093",
+      "timestamp": 8251200,
+      "type": "TRUCK_DEPARTED",
+      "severity": "info",
+      "entityId": "TRU-018"
+    },
+    {
+      "id": "EV-375094",
+      "timestamp": 8251200,
+      "type": "ROUTE_ASSIGNED",
+      "severity": "info",
+      "entityId": "TRU-015"
+    },
+    {
+      "id": "EV-375095",
+      "timestamp": 8251200,
+      "type": "CONTAINER_MOVED",
+      "severity": "info",
+      "entityId": "TRU-010"
+    },
+    {
+      "id": "EV-375096",
+      "timestamp": 8251200,
+      "type": "CHECKPOINT_INSPECTION",
+      "severity": "info",
+      "entityId": "TRU-002"
+    },
+    {
+      "id": "EV-375097",
+      "timestamp": 8251200,
+      "type": "ROUTE_COMPLETED",
+      "severity": "info",
+      "entityId": "TRU-012"
+    },
+    {
+      "id": "EV-375098",
+      "timestamp": 8251200,
+      "type": "DEPOT_TRANSFER",
+      "severity": "info",
+      "entityId": "TRU-015"
+    },
+    {
+      "id": "EV-375099",
+      "timestamp": 8251200,
+      "type": "ROUTE_COMPLETED",
+      "severity": "info",
+      "entityId": "TRU-024"
+    },
+    {
+      "id": "EV-375100",
+      "timestamp": 8251200,
       "type": "TRUCK_STAGE_ADVANCED",
       "severity": "info",
       "entityId": "TRU-001"
     },
     {
-      "id": "EV-373967",
-      "timestamp": 8229600,
+      "id": "EV-375101",
+      "timestamp": 8251200,
       "type": "TRUCK_STAGE_ADVANCED",
       "severity": "info",
-      "entityId": "TRU-002"
+      "entityId": "TRU-004"
     },
     {
-      "id": "EV-373968",
-      "timestamp": 8229600,
+      "id": "EV-375102",
+      "timestamp": 8251200,
       "type": "TRUCK_STAGE_ADVANCED",
       "severity": "info",
       "entityId": "TRU-006"
-    },
-    {
-      "id": "EV-373969",
-      "timestamp": 8229600,
-      "type": "TRUCK_STAGE_ADVANCED",
-      "severity": "info",
-      "entityId": "TRU-008"
-    },
-    {
-      "id": "EV-373970",
-      "timestamp": 8229600,
-      "type": "CARRIER_UNRESPONSIVE",
-      "severity": "warn",
-      "entityId": "TRU-012"
-    },
-    {
-      "id": "EV-373971",
-      "timestamp": 8229600,
-      "type": "TRUCK_STAGE_ADVANCED",
-      "severity": "info",
-      "entityId": "TRU-014"
-    },
-    {
-      "id": "EV-373972",
-      "timestamp": 8229600,
-      "type": "TRUCK_STAGE_ADVANCED",
-      "severity": "info",
-      "entityId": "TRU-015"
-    },
-    {
-      "id": "EV-373973",
-      "timestamp": 8229600,
-      "type": "TRUCK_STAGE_ADVANCED",
-      "severity": "info",
-      "entityId": "TRU-017"
-    },
-    {
-      "id": "EV-373974",
-      "timestamp": 8229600,
-      "type": "TRUCK_STAGE_ADVANCED",
-      "severity": "info",
-      "entityId": "TRU-022"
-    },
-    {
-      "id": "EV-373975",
-      "timestamp": 8229600,
-      "type": "TRUCK_STAGE_ADVANCED",
-      "severity": "info",
-      "entityId": "TRU-023"
-    },
-    {
-      "id": "EV-373951",
-      "timestamp": 8229300,
-      "type": "SHIP_ARRIVED",
-      "severity": "info",
-      "entityId": "TRU-015"
-    },
-    {
-      "id": "EV-373952",
-      "timestamp": 8229300,
-      "type": "TRUCK_ARRIVED",
-      "severity": "info",
-      "entityId": "TRU-012"
-    },
-    {
-      "id": "EV-373953",
-      "timestamp": 8229300,
-      "type": "TRUCK_ARRIVED",
-      "severity": "info",
-      "entityId": "TRU-015"
-    },
-    {
-      "id": "EV-373954",
-      "timestamp": 8229300,
-      "type": "CONTAINER_MOVED",
-      "severity": "info",
-      "entityId": "TRU-019"
     }
   ],
-  "tick": 380,
-  "lastTickReal": "2026-12-26T21:58:43.521Z",
-  "nextExpectedTickReal": "2026-12-27T03:58:43.623Z",
+  "tick": 381,
+  "lastTickReal": "2026-12-27T05:56:03.022Z",
+  "nextExpectedTickReal": "2026-12-27T11:56:03.121Z",
   "seed": 424242,
   "candidateExports": {
     "directory": "/home/runner/work/fraud-watch/fraud-watch/data/candidate-exports",
-    "exported": 199,
+    "exported": 200,
     "refused": 0,
     "candidates": [
       {
@@ -1343,6 +1343,12 @@
         "id": "MO-0173",
         "classification": "POTENTIAL_NEW_MO",
         "file": "mo-observation-44ed2c2aa4abc206a8291be1e304e7a7.json",
+        "schema_version": "mo-observation.v1"
+      },
+      {
+        "id": "MO-0174",
+        "classification": "KNOWN_MO",
+        "file": "mo-observation-cafe68c6ec0745645da118fb8e8e3fa0.json",
         "schema_version": "mo-observation.v1"
       }
     ]
