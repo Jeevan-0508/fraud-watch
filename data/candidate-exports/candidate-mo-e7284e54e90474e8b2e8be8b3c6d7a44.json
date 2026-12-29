@@ -2,10 +2,10 @@
   "schema_version": "candidate-mo.v1",
   "kind": "candidate_mo",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-28T22:37:31.134Z",
+  "exported_at": "2026-12-29T07:19:17.048Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 8380800
+    "sim_time_seconds_from_genesis": 8402400
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",

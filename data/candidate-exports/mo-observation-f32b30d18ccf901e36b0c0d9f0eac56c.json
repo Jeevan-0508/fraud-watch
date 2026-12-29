@@ -2,10 +2,10 @@
   "schema_version": "mo-observation.v1",
   "kind": "mo_observation",
   "data_class": "synthetic_simulation",
-  "exported_at": "2026-12-28T22:37:31.134Z",
+  "exported_at": "2026-12-29T07:19:17.048Z",
   "simulation": {
     "seed": 424242,
-    "sim_time_seconds_from_genesis": 8380800
+    "sim_time_seconds_from_genesis": 8402400
   },
   "source": {
     "repository": "Jeevan-0508/fraud-watch",
@@ -25,20 +25,20 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "ACCOUNT_TAKEOVER+SEAL_MISMATCH",
-    "correlation_index": 6,
+    "correlation_index": 27,
     "correlation_index_semantics": "synthetic_signal_index_not_probability",
-    "confidence_band": "MINIMAL",
+    "confidence_band": "WATCH",
     "recurrence_count": 11,
     "first_observed_at": 8342100,
     "opened_at": 8344500,
-    "last_observed_at": 8380800,
+    "last_observed_at": 8389500,
     "related_pattern_id": "FFT-003",
     "signal_types": [
       "ACCOUNT_TAKEOVER",
       "DRIVER_CHANGED",
       "SEAL_MISMATCH"
     ],
-    "signal_count": 3,
+    "signal_count": 4,
     "entity_ids": {
       "truck_id": "TRU-017",
       "driver_id": "DRI-032",
@@ -55,13 +55,13 @@
       "classification": "KNOWN_MO",
       "title": "Possible Carrier Identity Takeover",
       "signature": "ACCOUNT_TAKEOVER+SEAL_MISMATCH",
-      "correlationIndex": 6,
+      "correlationIndex": 27,
       "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-      "confidenceBand": "MINIMAL",
+      "confidenceBand": "WATCH",
       "recurrenceCount": 11,
       "firstObservedAt": 8342100,
       "openedAt": 8344500,
-      "lastObservedAt": 8380800,
+      "lastObservedAt": 8389500,
       "relatedPatternId": "FFT-003",
       "signalTypes": [
         "ACCOUNT_TAKEOVER",
@@ -87,6 +87,10 @@
         {
           "at": 8378700,
           "signalType": "DRIVER_CHANGED"
+        },
+        {
+          "at": 8382600,
+          "signalType": "SEAL_MISMATCH"
         }
       ],
       "signals": [
@@ -113,6 +117,14 @@
           "at": 8378700,
           "facilityId": "FAC-002",
           "facilityName": "South Gate"
+        },
+        {
+          "signalType": "SEAL_MISMATCH",
+          "contribution": 2.3,
+          "reliability": 0.75,
+          "at": 8382600,
+          "facilityId": null,
+          "facilityName": null
         }
       ],
       "sites": [
@@ -127,7 +139,7 @@
           "signalCount": 1
         }
       ],
-      "unsitedSignalCount": 1,
+      "unsitedSignalCount": 2,
       "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
       "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
       "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
