@@ -1,0 +1,190 @@
+{
+  "schema_version": "mo-observation.v1",
+  "kind": "mo_observation",
+  "data_class": "synthetic_simulation",
+  "exported_at": "2026-12-31T06:40:55.945Z",
+  "simulation": {
+    "seed": 424242,
+    "sim_time_seconds_from_genesis": 8575200
+  },
+  "source": {
+    "repository": "Jeevan-0508/fraud-watch",
+    "repository_url": "https://github.com/Jeevan-0508/fraud-watch",
+    "revision": null,
+    "authenticity": "unverified_export"
+  },
+  "taxonomy": {
+    "repository": "Jeevan-0508/freight-fraud-taxonomy",
+    "version": "1.2.0",
+    "source_commit": null,
+    "snapshot_sha256": "175f71eecd87e8f2a99995d757a8124ae6568f9a42dd46609533db9eab012e43"
+  },
+  "observation": {
+    "id": "MO-0179",
+    "status": "NEW",
+    "classification": "KNOWN_MO",
+    "title": "Possible Phantom Carrier",
+    "signature": "CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
+    "correlation_index": 12,
+    "correlation_index_semantics": "synthetic_signal_index_not_probability",
+    "confidence_band": "MINIMAL",
+    "recurrence_count": 8,
+    "first_observed_at": 8556764,
+    "opened_at": 8557800,
+    "last_observed_at": 8568300,
+    "related_pattern_id": "FFT-002",
+    "signal_types": [
+      "CARRIER_UNRESPONSIVE",
+      "FALSE_MILESTONE_STAMP",
+      "HANDOVER_GAP"
+    ],
+    "signal_count": 3,
+    "entity_ids": {
+      "truck_id": "TRU-023",
+      "driver_id": "DRI-004",
+      "trailer_id": "TRA-005",
+      "carrier_id": "CAR-007",
+      "facility_id": null
+    },
+    "classification_reason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
+    "classification_reason_note": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
+    "context": {
+      "kind": "fraud-watch-mo.v1",
+      "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
+      "status": "NEW",
+      "classification": "KNOWN_MO",
+      "title": "Possible Phantom Carrier",
+      "signature": "CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
+      "correlationIndex": 12,
+      "correlationIndexSemantics": "synthetic_signal_index_not_probability",
+      "confidenceBand": "MINIMAL",
+      "recurrenceCount": 8,
+      "firstObservedAt": 8556764,
+      "openedAt": 8557800,
+      "lastObservedAt": 8568300,
+      "relatedPatternId": "FFT-002",
+      "signalTypes": [
+        "CARRIER_UNRESPONSIVE",
+        "FALSE_MILESTONE_STAMP",
+        "HANDOVER_GAP"
+      ],
+      "entityIds": {
+        "truck_id": "TRU-023",
+        "driver_id": "DRI-004",
+        "trailer_id": "TRA-005",
+        "carrier_id": "CAR-007",
+        "facility_id": null
+      },
+      "timeline": [
+        {
+          "at": 8556764,
+          "signalType": "HANDOVER_GAP"
+        },
+        {
+          "at": 8556900,
+          "signalType": "FALSE_MILESTONE_STAMP"
+        },
+        {
+          "at": 8557800,
+          "signalType": "CARRIER_UNRESPONSIVE"
+        }
+      ],
+      "signals": [
+        {
+          "signalType": "HANDOVER_GAP",
+          "contribution": 1.1,
+          "reliability": 0.55,
+          "at": 8556764,
+          "facilityId": null,
+          "facilityName": null
+        },
+        {
+          "signalType": "FALSE_MILESTONE_STAMP",
+          "contribution": 1.7,
+          "reliability": 0.55,
+          "at": 8556900,
+          "facilityId": null,
+          "facilityName": null
+        },
+        {
+          "signalType": "CARRIER_UNRESPONSIVE",
+          "contribution": 1,
+          "reliability": 0.5,
+          "at": 8557800,
+          "facilityId": null,
+          "facilityName": null
+        }
+      ],
+      "sites": [],
+      "unsitedSignalCount": 3,
+      "siteSpread": "UNSITED",
+      "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
+      "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
+      "relatedPatterns": [
+        {
+          "id": "FFT-002",
+          "name": "Phantom Carrier",
+          "votes": 5,
+          "keywords": [
+            "carrier",
+            "fictitious",
+            "ghost",
+            "non-existent",
+            "phantom"
+          ]
+        },
+        {
+          "id": "FFT-004",
+          "name": "Fictitious Pickup",
+          "votes": 5,
+          "keywords": [
+            "collection",
+            "deception",
+            "fictitious",
+            "load theft",
+            "pickup"
+          ]
+        },
+        {
+          "id": "FFT-010",
+          "name": "Transport Document Fraud",
+          "votes": 5,
+          "keywords": [
+            "consignment",
+            "document",
+            "falsif",
+            "forgery",
+            "proof of delivery"
+          ]
+        }
+      ],
+      "resemblanceNotes": [
+        "This signal combination has recurred, and shares most vocabulary with Phantom Carrier (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
+        "Shares some vocabulary with: Fictitious Pickup, Transport Document Fraud.",
+        "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
+      ],
+      "legitimateExplanations": [
+        {
+          "title": "A newly registered company with no transport history bidding on freight.",
+          "actually": "A genuine new entrant, or a newly incorporated vehicle of an existing operator restructuring its business.",
+          "ruleOut": "Verify operating authority directly with the issuing authority, confirm insurance with the insurer, and confirm that declared equipment exists and is registered to the entity. A real new entrant passes all three; a phantom fails at least one."
+        },
+        {
+          "title": "A shared or serviced office address.",
+          "actually": "Small legitimate hauliers and freight agents commonly use serviced offices while operating from a separate yard.",
+          "ruleOut": "Ask for the operational depot or parking location separately from the registered address, and verify that it exists and is capable of holding the declared fleet."
+        }
+      ],
+      "countermeasures": [
+        {
+          "bucket": "detective",
+          "text": "Automatically flag a first-time counterparty bidding on a load above a defined value threshold for manual release."
+        },
+        {
+          "bucket": "responsive",
+          "text": "Treat a non-contactable carrier holding loaded cargo as a theft in progress and escalate to law enforcement immediately rather than as a service failure."
+        }
+      ]
+    }
+  }
+}
